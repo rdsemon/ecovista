@@ -11,7 +11,7 @@ export default function RootLayout({
   aqi,
   wind,
   weather,
-  temperature,
+  temparature,
 }) {
   return (
     <div className="wrapper">
@@ -33,7 +33,7 @@ export default function RootLayout({
             {aqi}
             {wind}
             {weather}
-            {temperature}
+            {temparature}
           </div>
         </div>
       </main>
